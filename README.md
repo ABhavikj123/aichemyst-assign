@@ -4,7 +4,7 @@
 
 Below is the mandatory screen recording demonstrating the application successfully surviving a continuous stream of connection drops, out of order sequence injections, and oversized context payloads under active Chaos Mode conditions:
 
-<video src="./frontend/public/chaos-mode-demo.mp4" controls width="100%" muted></video>
+<video src="https://github.com/user-attachments/assets/4337cb24-8aa7-4585-973e-20e6122f76db" controls width="100%" muted></video>
 
 *If the video component fails to load natively inside your markdown viewer interface, you can access the file directly via this path: [View Raw Chaos Mode Demonstration Video](./frontend/public/chaos-mode-demo.mp4).*
 
